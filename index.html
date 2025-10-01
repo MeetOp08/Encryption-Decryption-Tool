@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Encryption & Decryption Tool</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Encryption & Decryption Tool</h1>
+
+        <div class="form-group">
+            <label for="algorithm">Select Algorithm:</label>
+            <select id="algorithm">
+                <option value="caesar">Caesar Cipher</option>
+                <option value="vigenere">Vigenère Cipher</option>
+                <option value="playfair">Playfair Cipher</option>
+                <option value="mono">Monoalphabetic Cipher</option>
+                <option value="otp">One-Time Pad (OTP)</option>
+                <option value="aes">AES</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="text">Enter Text:</label>
+            <input type="text" id="text" placeholder="Type text here">
+        </div>
+
+        <div class="form-group">
+            <label for="key">Enter Key / Shift:</label>
+            <input type="text" id="key" placeholder="Caesar: number, Vigenère/Playfair/Mono/AES: text, OTP: same length as text">
+        </div>
+
+        <div class="buttons">
+            <button id="encryptBtn">Encrypt</button>
+            <button id="decryptBtn">Decrypt</button>
+        </div>
+
+        <h2>Result:</h2>
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
